@@ -53,3 +53,6 @@ temp/
 .cache/
 .turbo/
 .next/
+
+# IDE and package-manager local state
+.vscode/
