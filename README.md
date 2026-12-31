@@ -120,3 +120,11 @@ first surface and its `agent.app.config.json` (`APP_MANIFEST_SPEC.md`, `GITHUB_W
 - `DOCUMENTATION_SPEC.md` — Canon documentation layout.
 - `AGENTS_SPEC.md` — `AGENTS.md` sections, shims, and managed blocks.
 - `APPLICATION_SPEC.md` — application root architecture and identity.
+
+<!-- sdkwork:open-source:start -->
+## License
+
+This repository is licensed under `AGPL-3.0-or-later`; see [LICENSE](LICENSE). When a `COMMERCIAL-LICENSE.md` file is present, it governs commercial licensing terms.
+
+SDK integration documentation starts at [sdks/README.md](sdks/README.md). Family-level agent guides live at `sdks/<family>/AGENTS.md` with machine-readable capability indexes at `sdks/<family>/sdk-capabilities.json`.
+<!-- sdkwork:open-source:end -->
